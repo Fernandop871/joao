@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acompanhamento do Curso | CPET</title>
+<style>
+:root{--azul:#174a78;--azul2:#256da8;--fundo:#f3f6fa;--texto:#243247;--muted:#64748b;--verde:#16845b}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--fundo);color:var(--texto)}
+header{background:linear-gradient(120deg,var(--azul),var(--azul2));color:#fff;padding:30px 6%;}header h1{margin:0 0 8px;font-size:clamp(24px,4vw,34px)}header p{margin:0;opacity:.9}
+main{width:min(1000px,92%);margin:28px auto}.boas-vindas{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px}.boas-vindas h2{margin:0 0 6px}.boas-vindas p{margin:0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 5px 18px #1b355012}.card small{color:var(--muted)}.numero{font-size:30px;font-weight:bold;color:var(--azul);margin:8px 0}
+.secao{margin-top:20px}.secao h3{margin:0 0 14px}.progresso{height:12px;background:#e5edf5;border-radius:20px;overflow:hidden;margin:12px 0}.progresso span{display:block;width:65%;height:100%;background:var(--verde);border-radius:20px}
+.item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid #edf1f5}.item:last-child{border:0}.status{font-size:12px;font-weight:bold;color:var(--verde);background:#e8f6ef;padding:6px 10px;border-radius:20px;white-space:nowrap}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:26px}
+@media(max-width:680px){.grid{grid-template-columns:1fr}.card{padding:17px}header{padding:25px 5%}.boas-vindas{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header><h1>Painel do Aluno</h1><p>CPET · Acompanhamento da evolução acadêmica</p></header>
+<main>
+<section class="boas-vindas"><div><h2>Olá, João!</h2><p>Acompanhe seu desempenho e suas atividades do curso.</p></div><strong>Período letivo: 2026</strong></section>
+<section class="grid" aria-label="Resumo do aluno">
+<div class="card"><small>Progresso do curso</small><div class="numero">65%</div><div class="progresso"><span></span></div></div>
+<div class="card"><small>Atividades concluídas</small><div class="numero">13</div><small>de 20 atividades</small></div>
+<div class="card"><small>Frequência</small><div class="numero">92%</div><small>Participação registrada</small></div>
+</section>
+<section class="card secao"><h3>Minhas atividades</h3>
+<div class="item"><div><strong>Introdução à Informática</strong><br><small>Atividade 1 · Fundamentos</small></div><span class="status">Concluída</span></div>
+<div class="item"><div><strong>Construção de páginas Web</strong><br><small>Atividade 2 · HTML</small></div><span class="status">Em andamento</span></div>
+<div class="item"><div><strong>Banco de Dados</strong><br><small>Atividade 3 · Modelagem</small></div><span class="status">Pendente</span></div>
+</section>
+<section class="card secao"><h3>Próximos passos</h3><p>Finalizar a atividade de HTML e revisar os conteúdos de Banco de Dados.</p></section>
+</main>
+<footer> Página demonstrativa para atividade acadêmica · CPET</footer>
+</body>
+</html>
